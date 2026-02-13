@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Math Operations</title>
+</head>
+<body>
+  <h2>Enter Two Numbers</h2>
+  
+  <!-- Input fields -->
+  <input type="number" id="num1" placeholder="First number">
+  <input type="number" id="num2" placeholder="Second number">
+  
+  <!-- Button to calculate -->
+  <button onclick="calculate()">Calculate</button>
+  
+  <!-- Results area -->
+  <h3>Results:</h3>
+  <p id="addition"></p>
+  <p id="subtraction"></p>
+  <p id="multiplication"></p>
+  <p id="division"></p>
+
+  <script>
+    function calculate() {
+      // Get values from input fields
+      let num1 = parseFloat(document.getElementById("num1").value);
+      let num2 = parseFloat(document.getElementById("num2").value);
+
+      // Perform operations
+      document.getElementById("addition").innerText = "Addition: " + (num1 + num2);
+      document.getElementById("subtraction").innerText = "Subtraction: " + (num1 - num2);
+      document.getElementById("multiplication").innerText = "Multiplication: " + (num1 * num2);
+      document.getElementById("division").innerText = "Division: " + (num1 / num2);
+   document.getElementById("division").innerText = "Division: " + (num1 / num2);
+    }
+  </script>
+</body>
+</html>
